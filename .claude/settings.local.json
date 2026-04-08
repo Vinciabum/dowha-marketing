@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.youtube.com)",
+      "WebSearch",
+      "WebFetch(domain:martinfowler.com)",
+      "WebFetch(domain:www.humanlayer.dev)",
+      "Bash(touch:*)",
+      "Bash(pip install:*)",
+      "Bash(pip show:*)",
+      "Bash(python:*)",
+      "Bash(pip list:*)",
+      "Bash(pip --version)",
+      "Bash(echo \"EXIT: $?\")"
+    ]
+  }
+}
